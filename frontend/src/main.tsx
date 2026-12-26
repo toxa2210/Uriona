@@ -7,6 +7,7 @@ import "./layouts/desktop-shell.css";
 import "./layouts/mobile-shell.css";
 import "./mobile/mobile-home.css";
 import "./stride-district.css";
+import "./uriona-premium.css";
 import { App } from "./App";
 import { AppErrorBoundary } from "./AppErrorBoundary";
 
